@@ -1,0 +1,1 @@
+/Users/umang/Documents/projects/react-native-project/AppHealthCare/android/app/build/intermediates/cxx/Debug/2vi3d3v3/obj/x86

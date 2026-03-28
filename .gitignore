@@ -1,0 +1,79 @@
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Expo (if you ever use it)
+.expo/
+.expo-shared/
+
+# React Native
+android/.gradle/
+android/app/build/
+android/build/
+
+ios/Pods/
+ios/build/
+
+# Xcode
+ios/*.xcworkspace
+ios/*.xcuserdata
+ios/*.xcuserstate
+ios/DerivedData/
+
+# Android Studio
+*.iml
+.idea/
+.gradle/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Environment variables
+.env
+.env.*
+
+# Metro bundler
+.metro-cache/
+
+# Watchman
+.watchmanconfig
+
+# Jest
+coverage/
+
+# Temporary files
+tmp/
+temp/
+
+# VSCode
+.vscode/
+
+# Fastlane (if used later)
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/
+
+# Bundle files
+*.bundle
+
+# Build artifacts
+dist/
+build/
+
+# CocoaPods
+ios/Podfile.lock
+
+# Android local config
+android/local.properties
+
+# Keystore files (IMPORTANT)
+*.keystore
+*.jks
+*.p12
+
+# Debug files
+*.hprof
